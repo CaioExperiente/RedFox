@@ -140,6 +140,18 @@ pre code {
   border-bottom: 1px solid var(--line);
 }
 
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 2.5px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2), #ff9f43);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--accent) 70%, transparent);
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
 .header-inner {
   height: 100%;
   display: flex;
@@ -167,6 +179,11 @@ pre code {
   height: 34px;
   object-fit: contain;
   filter: drop-shadow(0 0 8px color-mix(in srgb, var(--accent) 45%, transparent));
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.brand:hover img {
+  transform: scale(1.12) rotate(-4deg);
 }
 
 .brand em {
@@ -308,10 +325,66 @@ h3 {
   pointer-events: none;
   background: radial-gradient(
     closest-side,
-    color-mix(in srgb, var(--accent) 17%, transparent),
+    color-mix(in srgb, var(--accent) 18%, transparent),
     transparent
   );
+  animation: glow-drift 12s ease-in-out infinite alternate;
   z-index: 0;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  bottom: -220px;
+  left: -140px;
+  width: 560px;
+  height: 560px;
+  pointer-events: none;
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--accent) 12%, transparent),
+    transparent
+  );
+  animation: glow-drift-alt 15s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+.hero-sparks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.spark {
+  position: absolute;
+  bottom: -16px;
+  width: var(--s, 4px);
+  height: var(--s, 4px);
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+  opacity: 0;
+  animation: spark-rise var(--d, 9s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+@keyframes glow-drift {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(-36px, 28px) scale(1.08); }
+}
+
+@keyframes glow-drift-alt {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(40px, -30px) scale(1.1); }
+}
+
+@keyframes spark-rise {
+  0% { transform: translateY(0) translateX(0) scale(0.6); opacity: 0; }
+  15% { opacity: 0.65; }
+  80% { opacity: 0.35; }
+  100% { transform: translateY(-540px) translateX(var(--dx, 24px)) scale(1.15); opacity: 0; }
 }
 
 .hero-grid {
@@ -334,6 +407,12 @@ h3 {
   background: color-mix(in srgb, var(--panel) 92%, transparent);
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+}
+
+.hero-emblem:hover {
+  transform: scale(1.07);
+  border-color: var(--accent);
 }
 
 .hero-emblem img {
@@ -341,6 +420,7 @@ h3 {
   height: 62px;
   object-fit: contain;
   filter: drop-shadow(0 0 10px color-mix(in srgb, var(--accent) 45%, transparent));
+  animation: fox-breathe 4.2s ease-in-out infinite;
 }
 
 .orbit-ring {
@@ -348,8 +428,41 @@ h3 {
   inset: -14px;
   border-radius: 50%;
   border: 1.5px dashed color-mix(in srgb, var(--accent) 42%, transparent);
-  animation: orbit-spin 38s linear infinite;
+  animation: orbit-spin 28s linear infinite;
   pointer-events: none;
+}
+
+.orbit-ring-2 {
+  position: absolute;
+  inset: -24px;
+  border-radius: 50%;
+  border: 1px dotted color-mix(in srgb, var(--accent) 26%, transparent);
+  animation: orbit-spin-rev 44s linear infinite;
+  pointer-events: none;
+}
+
+.orbit-ring-2::after {
+  content: "";
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 50%;
+  background: var(--accent-2);
+  box-shadow: 0 0 10px var(--accent-2);
+}
+
+@keyframes orbit-spin-rev {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes fox-breathe {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 10px color-mix(in srgb, var(--accent) 45%, transparent)); }
+  50% { transform: scale(1.05); filter: drop-shadow(0 0 18px color-mix(in srgb, var(--accent) 75%, transparent)); }
 }
 
 .orbit-ring::after {
@@ -443,6 +556,8 @@ h3 {
 }
 
 .btn {
+  position: relative;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -454,17 +569,22 @@ h3 {
   font-weight: 700;
   border: 1px solid transparent;
   cursor: pointer;
-  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease;
 }
 
 .btn svg {
   width: 18px;
   height: 18px;
   flex: none;
+  transition: transform 0.22s ease;
 }
 
 .btn:hover {
-  transform: translateY(-1px);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.btn:hover svg {
+  transform: scale(1.12);
 }
 
 .btn-primary {
@@ -473,9 +593,27 @@ h3 {
   box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 32%, transparent);
 }
 
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.26), transparent);
+  animation: btn-sheen 4.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes btn-sheen {
+  0%, 72% { left: -120%; }
+  100% { left: 140%; }
+}
+
 .btn-primary:hover {
   background: var(--accent-2);
   color: var(--on-accent);
+  box-shadow: 0 12px 30px color-mix(in srgb, var(--accent) 46%, transparent);
 }
 
 .btn-ghost {
@@ -503,6 +641,15 @@ h3 {
   border: 1px solid var(--line);
   background: var(--panel);
   box-shadow: var(--shadow);
+  animation: float-y 6.5s ease-in-out infinite;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.32s ease;
+}
+
+.hero-shot:hover {
+  animation-play-state: paused;
+  transform: translateY(-4px) scale(1.02);
+  border-color: color-mix(in srgb, var(--accent) 60%, var(--line));
+  box-shadow: 0 24px 60px color-mix(in srgb, var(--accent) 18%, rgba(0, 0, 0, 0.55));
 }
 
 .hero-shot img {
@@ -511,6 +658,16 @@ h3 {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: top left;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-shot:hover img {
+  transform: scale(1.03);
+}
+
+@keyframes float-y {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
 }
 
 .hero-shot figcaption {
@@ -542,6 +699,13 @@ h3 {
   padding: 1.45rem;
   display: flex;
   flex-direction: column;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.26s ease;
+}
+
+.grid .card:hover {
+  transform: translateY(-4px) scale(1.022);
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  box-shadow: 0 18px 40px color-mix(in srgb, var(--accent) 12%, rgba(0, 0, 0, 0.35));
 }
 
 .card-icon {
@@ -554,6 +718,12 @@ h3 {
   background: color-mix(in srgb, var(--accent) 16%, transparent);
   color: var(--accent);
   border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background 0.22s ease;
+}
+
+.card:hover .card-icon {
+  transform: scale(1.14) rotate(-5deg);
+  background: color-mix(in srgb, var(--accent) 26%, transparent);
 }
 
 .card-icon svg {
@@ -608,13 +778,13 @@ h3 {
   border-radius: 14px;
   overflow: hidden;
   cursor: zoom-in;
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.28s ease;
 }
 
 .shot-btn:hover {
-  transform: translateY(-3px);
+  transform: translateY(-5px) scale(1.03);
   border-color: var(--accent);
-  box-shadow: var(--shadow);
+  box-shadow: 0 20px 44px color-mix(in srgb, var(--accent) 16%, rgba(0, 0, 0, 0.45));
 }
 
 .shot-btn img {
@@ -624,6 +794,11 @@ h3 {
   object-fit: cover;
   object-position: top left;
   border-bottom: 1px solid var(--line);
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.shot-btn:hover img {
+  transform: scale(1.05);
 }
 
 .shot-meta {
@@ -731,6 +906,21 @@ dialog.lightbox::backdrop {
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 1.25rem;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.26s ease;
+}
+
+.platform-card:hover {
+  transform: translateY(-4px) scale(1.025);
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  box-shadow: 0 16px 36px color-mix(in srgb, var(--accent) 12%, rgba(0, 0, 0, 0.35));
+}
+
+.platform-card .mark {
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.platform-card:hover .mark {
+  transform: scale(1.12) rotate(4deg);
 }
 
 .platform-head {
@@ -783,6 +973,7 @@ dialog.lightbox::backdrop {
 
 .price-card {
   position: relative;
+  overflow: hidden;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -790,18 +981,25 @@ dialog.lightbox::backdrop {
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
-  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.28s ease;
 }
 
 .price-card:hover {
-  transform: translateY(-2px);
-  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+  transform: translateY(-6px) scale(1.03);
+  border-color: var(--accent);
+  box-shadow: 0 22px 48px color-mix(in srgb, var(--accent) 18%, rgba(0, 0, 0, 0.45));
 }
 
 .price-card.featured {
   background: color-mix(in srgb, var(--accent) 9%, var(--panel));
   border-color: color-mix(in srgb, var(--accent) 60%, var(--line));
   box-shadow: var(--shadow);
+  animation: featured-pulse 4.5s ease-in-out infinite;
+}
+
+@keyframes featured-pulse {
+  0%, 100% { box-shadow: 0 18px 44px color-mix(in srgb, var(--accent) 16%, rgba(0, 0, 0, 0.4)); }
+  50% { box-shadow: 0 20px 54px color-mix(in srgb, var(--accent) 30%, rgba(0, 0, 0, 0.45)); }
 }
 
 .price-head {
@@ -882,10 +1080,11 @@ dialog.lightbox::backdrop {
   font-size: 0.88rem;
   font-weight: 600;
   cursor: pointer;
-  transition: border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.16s ease, background 0.16s ease, color 0.16s ease;
 }
 
 .plan-chip:hover {
+  transform: scale(1.05);
   border-color: var(--accent);
   color: var(--ink);
 }
@@ -989,12 +1188,13 @@ dialog.lightbox::backdrop {
   border: 1px solid var(--line);
   background: var(--field);
   color: var(--ink);
-  transition: transform 0.16s ease, border-color 0.16s ease;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.24s ease;
 }
 
 .dl:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px) scale(1.022);
   border-color: var(--accent);
+  box-shadow: 0 14px 32px color-mix(in srgb, var(--accent) 16%, rgba(0, 0, 0, 0.35));
   color: var(--ink);
 }
 
@@ -1232,7 +1432,7 @@ td {
 
 .link-list a:hover {
   border-color: var(--accent);
-  transform: translateX(2px);
+  transform: translateX(4px) scale(1.018);
 }
 
 .link-list a span {
@@ -1336,7 +1536,15 @@ td {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .orbit-ring {
+  .orbit-ring,
+  .orbit-ring-2,
+  .hero::before,
+  .hero::after,
+  .hero-emblem img,
+  .hero-shot,
+  .btn-primary::after,
+  .price-card.featured,
+  .spark {
     animation: none;
   }
   .js .reveal {

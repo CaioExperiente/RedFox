@@ -59,13 +59,46 @@
     });
   }
 
-  /* ===== Scroll Reveal ===== */
+  /* ===== Scroll Progress Bar ===== */
+  var progressBar = document.getElementById('scroll-progress');
+  if (progressBar) {
+    var updateProgress = function () {
+      var docH = document.documentElement.scrollHeight - window.innerHeight;
+      var pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+      progressBar.style.width = pct.toFixed(1) + '%';
+    };
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+  }
+
+  /* ===== Hero Floating Sparks ===== */
+  var sparksHost = document.getElementById('hero-sparks');
+  if (sparksHost && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    for (var sp = 0; sp < 14; sp++) {
+      var dot = document.createElement('span');
+      dot.className = 'spark';
+      dot.style.left = (6 + (sp * 7.1) % 88) + '%';
+      dot.style.setProperty('--s', (3 + (sp % 3) * 1.5) + 'px');
+      dot.style.setProperty('--d', (7 + (sp % 5) * 1.8) + 's');
+      dot.style.setProperty('--delay', (-sp * 0.9) + 's');
+      dot.style.setProperty('--dx', ((sp % 2 === 0 ? 1 : -1) * (14 + (sp % 4) * 10)) + 'px');
+      sparksHost.appendChild(dot);
+    }
+  }
+
+  /* ===== Scroll Reveal (with subtle stagger inside grids) ===== */
   var reveals = document.querySelectorAll('.reveal');
+  document.querySelectorAll('.grid, .gallery, .platforms, .pricing-grid').forEach(function (container) {
+    container.querySelectorAll('.reveal').forEach(function (child, idx) {
+      child.style.transitionDelay = Math.min(idx * 65, 320) + 'ms';
+    });
+  });
   if (reveals.length && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
           entry.target.classList.add('in');
+          setTimeout(function () { entry.target.style.transitionDelay = '0ms'; }, 600);
           io.unobserve(entry.target);
         }
       });
