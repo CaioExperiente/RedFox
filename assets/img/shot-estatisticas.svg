@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Painel de Estatísticas do RedFox">
+  <defs>
+    <radialGradient id="glow1" cx="95%" cy="5%" r="55%">
+      <stop offset="0%" stop-color="#7a0a14" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b0e"/>
+      <stop offset="100%" stop-color="#0c0709"/>
+    </linearGradient>
+    <linearGradient id="navOn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d2a"/>
+      <stop offset="100%" stop-color="#7d0b14"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a30f1b"/>
+      <stop offset="100%" stop-color="#ff3b3b"/>
+    </linearGradient>
+    <radialGradient id="icGrad" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ff4b4b"/>
+      <stop offset="100%" stop-color="#8f0c16"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#08080a"/>
+  <rect width="1200" height="750" fill="url(#glow1)"/>
+  <rect width="1200" height="34" fill="#0d0a0c"/>
+  <line x1="0" y1="34" x2="1200" y2="34" stroke="#2a0b10"/>
+  <circle cx="22" cy="17" r="5.5" fill="#e11d2a"/><circle cx="40" cy="17" r="5.5" fill="#f59e0b"/><circle cx="58" cy="17" r="5.5" fill="#22c55e"/>
+  <text x="600" y="21" text-anchor="middle" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">RedFox — Estatísticas e Métricas de Envio</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="34" width="230" height="716" fill="#0a0709" fill-opacity="0.85"/>
+  <line x1="230" y1="34" x2="230" y2="750" stroke="#2a0b10"/>
+  <circle cx="115" cy="94" r="34" fill="#1a0b0e" stroke="#5c0f17" stroke-width="1.5"/>
+  <path d="M98 106 L104 82 L115 92 L126 82 L132 106 L115 114 Z" fill="#e11d2a"/>
+  <text x="115" y="152" text-anchor="middle" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="900" font-style="italic">RED<tspan fill="#ff4b4b">FOX</tspan></text>
+  <text x="34" y="217" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Início</text>
+  <text x="34" y="261" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Conversas</text>
+  <text x="34" y="305" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Perfis</text>
+  <rect x="16" y="324" width="198" height="40" rx="10" fill="url(#navOn)"/>
+  <text x="34" y="349" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Estatísticas</text>
+
+  <!-- 5 KPI Cards -->
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <rect x="264" y="72" width="170" height="86" rx="14" fill="#120a0c" stroke="#5c0f17"/>
+    <circle cx="300" cy="115" r="22" fill="url(#icGrad)"/><text x="300" y="121" text-anchor="middle" fill="#fff" font-size="16">📅</text>
+    <text x="334" y="102" fill="#a3a3a3" font-size="12">Hoje</text><text x="334" y="132" fill="#f2f2f2" font-size="28" font-weight="800">38</text>
+
+    <rect x="447" y="72" width="170" height="86" rx="14" fill="#120a0c" stroke="#5c0f17"/>
+    <circle cx="483" cy="115" r="22" fill="url(#icGrad)"/><text x="483" y="121" text-anchor="middle" fill="#fff" font-size="16">➤</text>
+    <text x="517" y="102" fill="#a3a3a3" font-size="12">Pendentes</text><text x="517" y="132" fill="#f2f2f2" font-size="28" font-weight="800">112</text>
+
+    <rect x="630" y="72" width="170" height="86" rx="14" fill="#120a0c" stroke="#5c0f17"/>
+    <circle cx="666" cy="115" r="22" fill="url(#icGrad)"/><text x="666" y="121" text-anchor="middle" fill="#fff" font-size="16">✉</text>
+    <text x="700" y="102" fill="#a3a3a3" font-size="12">Enviados</text><text x="700" y="132" fill="#f2f2f2" font-size="28" font-weight="800">642</text>
+
+    <rect x="813" y="72" width="170" height="86" rx="14" fill="#120a0c" stroke="#5c0f17"/>
+    <circle cx="849" cy="115" r="22" fill="url(#icGrad)"/><text x="849" y="121" text-anchor="middle" fill="#fff" font-size="16">✕</text>
+    <text x="883" y="102" fill="#a3a3a3" font-size="12">Erros</text><text x="883" y="132" fill="#f2f2f2" font-size="28" font-weight="800">9</text>
+
+    <rect x="996" y="72" width="170" height="86" rx="14" fill="#120a0c" stroke="#5c0f17"/>
+    <circle cx="1032" cy="115" r="22" fill="url(#icGrad)"/><text x="1032" y="121" text-anchor="middle" fill="#fff" font-size="16">✓</text>
+    <text x="1066" y="102" fill="#a3a3a3" font-size="12">Saíram</text><text x="1066" y="132" fill="#f2f2f2" font-size="28" font-weight="800">14</text>
+  </g>
+
+  <!-- Bar chart card -->
+  <rect x="264" y="182" width="902" height="388" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="290" y="218" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="700">Envios nos últimos dias</text>
+  <text x="290" y="240" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">Volume consolidado de todos os chips em rodízio</text>
+
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="13">
+    <text x="290" y="286" fill="#a3a3a3">09/12</text><rect x="352" y="272" width="460" height="18" rx="9" fill="url(#barGrad)"/><text x="826" y="286" fill="#f2f2f2" font-weight="700">38</text>
+    <text x="290" y="328" fill="#a3a3a3">08/12</text><rect x="352" y="314" width="660" height="18" rx="9" fill="url(#barGrad)"/><text x="1026" y="328" fill="#f2f2f2" font-weight="700">55</text>
+    <text x="290" y="370" fill="#a3a3a3">07/12</text><rect x="352" y="356" width="580" height="18" rx="9" fill="url(#barGrad)"/><text x="946" y="370" fill="#f2f2f2" font-weight="700">48</text>
+    <text x="290" y="412" fill="#a3a3a3">06/12</text><rect x="352" y="398" width="720" height="18" rx="9" fill="url(#barGrad)"/><text x="1086" y="412" fill="#f2f2f2" font-weight="700">60</text>
+    <text x="290" y="454" fill="#a3a3a3">05/12</text><rect x="352" y="440" width="510" height="18" rx="9" fill="url(#barGrad)"/><text x="876" y="454" fill="#f2f2f2" font-weight="700">42</text>
+    <text x="290" y="496" fill="#a3a3a3">04/12</text><rect x="352" y="482" width="615" height="18" rx="9" fill="url(#barGrad)"/><text x="981" y="496" fill="#f2f2f2" font-weight="700">51</text>
+    <text x="290" y="538" fill="#a3a3a3">03/12</text><rect x="352" y="524" width="410" height="18" rx="9" fill="url(#barGrad)"/><text x="776" y="538" fill="#f2f2f2" font-weight="700">34</text>
+  </g>
+
+  <!-- Summary card -->
+  <rect x="264" y="592" width="902" height="122" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="290" y="628" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700">Resumo geral</text>
+  <text x="290" y="660" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="15">Enviados: <tspan fill="#4ade80" font-weight="700">642</tspan>  ·  Erros: <tspan fill="#ff6b6b" font-weight="700">9</tspan>  ·  Taxa de sucesso: <tspan fill="#4ade80" font-weight="700">99%</tspan>  ·  Pediram para sair: <tspan fill="#f59e0b" font-weight="700">14</tspan></text>
+  <text x="290" y="688" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Todos os pedidos de SAIR ficam registrados permanentemente na tabela de bloqueados no dados.db.</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Tela de Perfis Multichips do RedFox">
+  <defs>
+    <radialGradient id="glow1" cx="95%" cy="5%" r="55%">
+      <stop offset="0%" stop-color="#7a0a14" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b0e"/>
+      <stop offset="100%" stop-color="#0c0709"/>
+    </linearGradient>
+    <linearGradient id="btnRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff3b3b"/>
+      <stop offset="100%" stop-color="#a30f1b"/>
+    </linearGradient>
+    <linearGradient id="navOn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d2a"/>
+      <stop offset="100%" stop-color="#7d0b14"/>
+    </linearGradient>
+    <radialGradient id="avGrad" cx="35%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ff4b4b"/>
+      <stop offset="100%" stop-color="#8f0c16"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#08080a"/>
+  <rect width="1200" height="750" fill="url(#glow1)"/>
+  <rect width="1200" height="34" fill="#0d0a0c"/>
+  <line x1="0" y1="34" x2="1200" y2="34" stroke="#2a0b10"/>
+  <circle cx="22" cy="17" r="5.5" fill="#e11d2a"/><circle cx="40" cy="17" r="5.5" fill="#f59e0b"/><circle cx="58" cy="17" r="5.5" fill="#22c55e"/>
+  <text x="600" y="21" text-anchor="middle" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">RedFox — Perfis e Rodízio Multichips</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="34" width="230" height="716" fill="#0a0709" fill-opacity="0.85"/>
+  <line x1="230" y1="34" x2="230" y2="750" stroke="#2a0b10"/>
+  <circle cx="115" cy="94" r="34" fill="#1a0b0e" stroke="#5c0f17" stroke-width="1.5"/>
+  <path d="M98 106 L104 82 L115 92 L126 82 L132 106 L115 114 Z" fill="#e11d2a"/>
+  <text x="115" y="152" text-anchor="middle" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="900" font-style="italic">RED<tspan fill="#ff4b4b">FOX</tspan></text>
+  <text x="34" y="217" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Início</text>
+  <text x="34" y="261" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Conversas</text>
+  <rect x="16" y="280" width="198" height="40" rx="10" fill="url(#navOn)"/>
+  <text x="34" y="305" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Perfis</text>
+  <text x="34" y="345" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Estatísticas</text>
+  <text x="34" y="387" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Configurações</text>
+
+  <!-- Header Card -->
+  <rect x="264" y="64" width="902" height="86" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="288" y="98" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="700">Perfis Multichips</text>
+  <text x="288" y="122" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Conecte até 10 chips de consultores. Todos os perfis conectados entram automaticamente no rodízio.</text>
+  <rect x="1010" y="88" width="134" height="38" rx="10" fill="url(#btnRed)"/>
+  <text x="1077" y="112" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">＋ Criar perfil</text>
+
+  <!-- Profile Cards Grid -->
+  <!-- Card 1 -->
+  <rect x="264" y="170" width="288" height="106" rx="14" fill="url(#cardBg)" stroke="#e11d2a" stroke-width="1.5"/>
+  <circle cx="304" cy="223" r="24" fill="url(#avGrad)"/>
+  <text x="304" y="230" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="800">★</text>
+  <text x="342" y="206" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700">Principal</text>
+  <text x="342" y="226" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">+55 (75) 99912-3400</text>
+  <rect x="342" y="238" width="96" height="22" rx="11" fill="#0d0709" stroke="#5c0f17"/>
+  <circle cx="355" cy="249" r="4" fill="#22c55e"/><text x="366" y="253" fill="#e5e5e5" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Conectado</text>
+
+  <!-- Card 2 -->
+  <rect x="571" y="170" width="288" height="106" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <circle cx="611" cy="223" r="24" fill="url(#avGrad)"/>
+  <text x="611" y="230" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="800">L</text>
+  <text x="649" y="206" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700">Loja Centro</text>
+  <text x="649" y="226" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">+55 (75) 99844-1029</text>
+  <rect x="649" y="238" width="96" height="22" rx="11" fill="#0d0709" stroke="#5c0f17"/>
+  <circle cx="662" cy="249" r="4" fill="#22c55e"/><text x="673" y="253" fill="#e5e5e5" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Conectado</text>
+
+  <!-- Card 3 -->
+  <rect x="878" y="170" width="288" height="106" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <circle cx="918" cy="223" r="24" fill="url(#avGrad)"/>
+  <text x="918" y="230" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="800">C</text>
+  <text x="956" y="206" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700">Comercial 01</text>
+  <text x="956" y="226" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">+55 (11) 98701-5521</text>
+  <rect x="956" y="238" width="96" height="22" rx="11" fill="#0d0709" stroke="#5c0f17"/>
+  <circle cx="969" cy="249" r="4" fill="#22c55e"/><text x="980" y="253" fill="#e5e5e5" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Conectado</text>
+
+  <!-- Card 4 -->
+  <rect x="264" y="294" width="288" height="106" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <circle cx="304" cy="347" r="24" fill="url(#avGrad)"/>
+  <text x="304" y="354" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="800">P</text>
+  <text x="342" y="330" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700">Pós-Vendas</text>
+  <text x="342" y="350" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">+55 (11) 97211-8890</text>
+  <rect x="342" y="362" width="128" height="22" rx="11" fill="#0d0709" stroke="#5c0f17"/>
+  <circle cx="355" cy="373" r="4" fill="#f59e0b"/><text x="366" y="377" fill="#e5e5e5" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Aguardando código</text>
+
+  <!-- Add card -->
+  <rect x="571" y="294" width="288" height="106" rx="14" fill="#0c0709" stroke="#5c0f17" stroke-dasharray="6 5"/>
+  <text x="715" y="352" text-anchor="middle" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="600">＋ Adicionar novo chip</text>
+
+  <!-- Pairing detail panel -->
+  <rect x="264" y="424" width="902" height="296" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="288" y="458" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700">Conectar por número — Pós-Vendas</text>
+  <text x="288" y="479" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Escolha conectar via QR Code ou digite o código de pareamento diretamente no WhatsApp do celular:</text>
+
+  <rect x="288" y="504" width="320" height="86" rx="14" fill="#0b0b0d" stroke="#e11d2a" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="448" y="560" text-anchor="middle" fill="#f2f2f2" font-family="Consolas, monospace" font-size="34" font-weight="800" letter-spacing="6">RF4K-9M2X</text>
+
+  <text x="640" y="528" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600">No celular do chip:</text>
+  <text x="640" y="552" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">1. Abra o WhatsApp → Aparelhos conectados</text>
+  <text x="640" y="574" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">2. Toque em "Conectar um aparelho"</text>
+  <text x="640" y="596" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">3. Selecione "Conectar com número de telefone"</text>
+
+  <rect x="288" y="622" width="854" height="72" rx="12" fill="#0d0709" stroke="#2a0b10"/>
+  <text x="308" y="649" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">Sessões persistentes em .wwebjs_auth/session-perfil-N</text>
+  <text x="308" y="672" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">Ao reiniciar o RedFox, todos os perfis já conectados voltam automaticamente, sem precisar ler QR Code de novo.</text>
+</svg>

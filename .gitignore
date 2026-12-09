@@ -1,0 +1,7 @@
+# O GitHub bloqueia arquivos > 100 MB em commits comuns.
+# O instalador RedFox-Setup-1.1.0.exe (122,3 MB) deve ser enviado
+# na aba "Releases" do repositório no GitHub (limite de até 2 GB grátis).
+downloads/*.exe
+*.log
+.DS_Store
+Thumbs.db

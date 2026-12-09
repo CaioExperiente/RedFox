@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — RedFox</title>
+  <link rel="icon" href="assets/img/redfox.ico" sizes="any">
+  <link rel="icon" type="image/png" href="assets/img/raposa.png">
+  <script src="assets/js/boot.js"></script>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/raposa.png" alt="Logo RedFox" width="34" height="34">
+        <span>Red<em>Fox</em></span>
+      </a>
+      <div class="header-tools">
+        <a class="icon-btn" href="index.html">← Voltar ao site</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Alternar tema"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap doc">
+    <p class="eyebrow">Documentação legal</p>
+    <h1>Política de Privacidade</h1>
+    <p>Última atualização: dezembro de 2026 · Aplicável ao aplicativo desktop <strong>RedFox (v1.1.0)</strong> e a este site institucional.</p>
+
+    <h2>1. Arquitetura 100% local</h2>
+    <p>O RedFox foi projetado para funcionar inteiramente no computador do usuário. Nenhuma planilha de contatos, número de telefone, CNPJ, conteúdo de mensagem ou histórico de conversas é enviado para servidores da equipe RedFox.</p>
+
+    <h2>2. Dados armazenados no seu computador</h2>
+    <ul>
+      <li><code>dados.db</code>: banco SQLite local contendo contatos importados, histórico de envios, configurações de cadência e a lista permanente de números bloqueados (pedidos de <code>SAIR</code>).</li>
+      <li><code>.wwebjs_auth/</code>: credenciais de sessão do WhatsApp Web para o chip principal e perfis adicionais. Trata-se de dado sensível — nunca compartilhe essa pasta com terceiros.</li>
+      <li><code>licenca.dat</code>: arquivo de validação offline da chave de licença.</li>
+      <li><code>logs/sistema.log</code> e <code>logs/inicializacao.log</code>: registros técnicos locais para diagnóstico em caso de suporte.</li>
+    </ul>
+
+    <h2>3. Opt-out e conformidade com a LGPD</h2>
+    <p>O controlador dos dados pessoais importados para o RedFox é o próprio usuário ou empresa que opera o software. O RedFox oferece proteção técnica auxiliar bloqueando permanentemente contatos que respondam <code>SAIR</code>, <code>PARAR</code>, <code>STOP</code>, <code>CANCELAR</code> ou <code>DESCADASTRAR</code>, mesmo após limpeza do histórico ou nova importação de planilha.</p>
+
+    <h2>4. Cookies e armazenamento neste site</h2>
+    <p>Este site institucional não utiliza rastreadores publicitários nem cookies de terceiros. Apenas a preferência de tema claro/escuro é salva localmente no navegador via <code>localStorage</code> (<code>redfox-theme</code>).</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="disclaimer" style="margin-top:0;padding-top:0;border-top:0;">
+        RedFox — Disparo WhatsApp com Rodízio Multichips · <a href="index.html">Início</a> · <a href="termos.html">Termos de uso</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

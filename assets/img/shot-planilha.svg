@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Importação inteligente de planilhas no RedFox">
+  <defs>
+    <radialGradient id="glow1" cx="95%" cy="5%" r="55%">
+      <stop offset="0%" stop-color="#7a0a14" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b0e"/>
+      <stop offset="100%" stop-color="#0c0709"/>
+    </linearGradient>
+    <linearGradient id="btnRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff3b3b"/>
+      <stop offset="100%" stop-color="#a30f1b"/>
+    </linearGradient>
+    <linearGradient id="navOn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d2a"/>
+      <stop offset="100%" stop-color="#7d0b14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#08080a"/>
+  <rect width="1200" height="750" fill="url(#glow1)"/>
+  <rect width="1200" height="34" fill="#0d0a0c"/>
+  <line x1="0" y1="34" x2="1200" y2="34" stroke="#2a0b10"/>
+  <circle cx="22" cy="17" r="5.5" fill="#e11d2a"/><circle cx="40" cy="17" r="5.5" fill="#f59e0b"/><circle cx="58" cy="17" r="5.5" fill="#22c55e"/>
+  <text x="600" y="21" text-anchor="middle" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">RedFox — Importação de Planilhas Excel e CSV</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="34" width="230" height="716" fill="#0a0709" fill-opacity="0.85"/>
+  <line x1="230" y1="34" x2="230" y2="750" stroke="#2a0b10"/>
+  <circle cx="115" cy="94" r="34" fill="#1a0b0e" stroke="#5c0f17" stroke-width="1.5"/>
+  <path d="M98 106 L104 82 L115 92 L126 82 L132 106 L115 114 Z" fill="#e11d2a"/>
+  <text x="115" y="152" text-anchor="middle" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="900" font-style="italic">RED<tspan fill="#ff4b4b">FOX</tspan></text>
+  <rect x="16" y="192" width="198" height="40" rx="10" fill="url(#navOn)"/>
+  <text x="34" y="217" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Início</text>
+  <text x="34" y="261" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Conversas</text>
+  <text x="34" y="305" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Perfis</text>
+  <text x="34" y="345" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Estatísticas</text>
+
+  <!-- Import Card -->
+  <rect x="264" y="70" width="902" height="390" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="290" y="106" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="20" font-weight="700">Importar Planilha</text>
+  <text x="290" y="128" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Excel (.xlsx, .xls) ou CSV · detecção automática de colunas e formatação de CNPJ</text>
+
+  <rect x="290" y="146" width="850" height="44" rx="10" fill="#0b0b0d" stroke="#2c1014"/>
+  <rect x="302" y="154" width="136" height="28" rx="6" fill="#2a0b10" stroke="#5c0f17"/>
+  <text x="370" y="172" text-anchor="middle" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="12">Escolher arquivo</text>
+  <text x="454" y="172" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">carteira_clientes_2026.xlsx (248 linhas detectadas)</text>
+
+  <!-- Mapping row -->
+  <g font-family="Segoe UI, system-ui, sans-serif">
+    <text x="290" y="218" fill="#a3a3a3" font-size="11.5">Nome</text>
+    <rect x="290" y="226" width="202" height="36" rx="9" fill="#0b0b0d" stroke="#e11d2a"/>
+    <text x="302" y="249" fill="#f2f2f2" font-size="12.5">Razão Social — Alfa…</text>
+
+    <text x="506" y="218" fill="#a3a3a3" font-size="11.5">Telefone</text>
+    <rect x="506" y="226" width="202" height="36" rx="9" fill="#0b0b0d" stroke="#e11d2a"/>
+    <text x="518" y="249" fill="#f2f2f2" font-size="12.5">WhatsApp — 1198842…</text>
+
+    <text x="722" y="218" fill="#a3a3a3" font-size="11.5">CNPJ (opcional)</text>
+    <rect x="722" y="226" width="202" height="36" rx="9" fill="#0b0b0d" stroke="#e11d2a"/>
+    <text x="734" y="249" fill="#f2f2f2" font-size="12.5">CNPJ — 12.345.678/0001…</text>
+
+    <text x="938" y="218" fill="#a3a3a3" font-size="11.5">DDD (se separado)</text>
+    <rect x="938" y="226" width="202" height="36" rx="9" fill="#0b0b0d" stroke="#2c1014"/>
+    <text x="950" y="249" fill="#a3a3a3" font-size="12.5">(nenhuma)</text>
+  </g>
+
+  <!-- Checkbox -->
+  <rect x="290" y="282" width="16" height="16" rx="4" fill="#e11d2a"/>
+  <path d="M294 290 L297 293 L303 286" stroke="#fff" stroke-width="2" fill="none"/>
+  <text x="316" y="295" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Importar só celulares (ignora automaticamente telefones fixos)</text>
+
+  <!-- Preview box -->
+  <rect x="290" y="314" width="850" height="84" rx="10" fill="#0d0709" stroke="#2a0b10"/>
+  <text x="306" y="336" fill="#4ade80" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">248 linhas válidas. Prévia (nome → telefone → CNPJ):</text>
+  <text x="306" y="358" fill="#cfcfcf" font-family="Consolas, monospace" font-size="12">Distribuidora Alfa → 11988421094 → 12.345.678/0001-90</text>
+  <text x="306" y="376" fill="#cfcfcf" font-family="Consolas, monospace" font-size="12">Mercantil Horizonte → 75991204431 → 34.987.120/0001-12</text>
+
+  <rect x="290" y="410" width="144" height="36" rx="10" fill="url(#btnRed)"/>
+  <text x="362" y="433" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">☁ Importar agora</text>
+  <text x="454" y="433" fill="#4ade80" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">✓ 239 importados · 4 bloqueados (SAIR) · 5 fixos ignorados</text>
+
+  <!-- Manual Add Card -->
+  <rect x="264" y="480" width="902" height="236" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="290" y="514" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="18" font-weight="700">Adicionar contatos manualmente</text>
+  <text x="290" y="535" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">Um por linha no formato: nome;telefone;cnpj (CNPJ opcional)</text>
+  <rect x="290" y="552" width="850" height="92" rx="10" fill="#0b0b0d" stroke="#2c1014"/>
+  <text x="306" y="578" fill="#cfcfcf" font-family="Consolas, monospace" font-size="12.5">João Silva;75999887766;12345678000190</text>
+  <text x="306" y="600" fill="#cfcfcf" font-family="Consolas, monospace" font-size="12.5">Padaria Central;11987654321;98765432000110</text>
+  <text x="306" y="622" fill="#cfcfcf" font-family="Consolas, monospace" font-size="12.5">Maria Oliveira;21977112233</text>
+  <rect x="290" y="660" width="128" height="36" rx="10" fill="url(#btnRed)"/>
+  <text x="354" y="683" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">Adicionar</text>
+</svg>

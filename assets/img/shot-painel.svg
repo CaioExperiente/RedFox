@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Painel principal do RedFox">
+  <defs>
+    <radialGradient id="glow1" cx="95%" cy="5%" r="55%">
+      <stop offset="0%" stop-color="#7a0a14" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="5%" cy="95%" r="45%">
+      <stop offset="0%" stop-color="#7a0a14" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b0e"/>
+      <stop offset="100%" stop-color="#0c0709"/>
+    </linearGradient>
+    <linearGradient id="btnRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff3b3b"/>
+      <stop offset="100%" stop-color="#a30f1b"/>
+    </linearGradient>
+    <linearGradient id="navOn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e11d2a"/>
+      <stop offset="100%" stop-color="#7d0b14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#08080a"/>
+  <rect width="1200" height="750" fill="url(#glow1)"/>
+  <rect width="1200" height="750" fill="url(#glow2)"/>
+
+  <!-- Window top bar -->
+  <rect width="1200" height="34" fill="#0d0a0c"/>
+  <line x1="0" y1="34" x2="1200" y2="34" stroke="#2a0b10"/>
+  <circle cx="22" cy="17" r="5.5" fill="#e11d2a"/>
+  <circle cx="40" cy="17" r="5.5" fill="#f59e0b"/>
+  <circle cx="58" cy="17" r="5.5" fill="#22c55e"/>
+  <text x="600" y="21" text-anchor="middle" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">RedFox — Disparo WhatsApp v1.1.0</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="34" width="230" height="716" fill="#0a0709" fill-opacity="0.85"/>
+  <line x1="230" y1="34" x2="230" y2="750" stroke="#2a0b10"/>
+  <!-- Brand mark in sidebar -->
+  <circle cx="115" cy="94" r="34" fill="#1a0b0e" stroke="#5c0f17" stroke-width="1.5"/>
+  <path d="M98 106 L104 82 L115 92 L126 82 L132 106 L115 114 Z" fill="#e11d2a"/>
+  <circle cx="109" cy="96" r="2.2" fill="#fff"/>
+  <circle cx="121" cy="96" r="2.2" fill="#fff"/>
+  <text x="115" y="152" text-anchor="middle" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="900" font-style="italic">RED<tspan fill="#ff4b4b">FOX</tspan></text>
+  <text x="115" y="168" text-anchor="middle" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="8.5" letter-spacing="1.6">CONECTE • ENVIE • VENDA MAIS</text>
+
+  <!-- Nav items -->
+  <rect x="16" y="192" width="198" height="40" rx="10" fill="url(#navOn)"/>
+  <text x="34" y="217" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="600">Início</text>
+  <text x="34" y="261" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Conversas</text>
+  <text x="34" y="303" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Perfis (4 chips)</text>
+  <text x="34" y="345" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Estatísticas</text>
+  <text x="34" y="387" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Configurações</text>
+  <text x="34" y="429" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Sobre</text>
+
+  <!-- Promo & Shutdown -->
+  <rect x="16" y="596" width="198" height="72" rx="12" fill="#0d0709" stroke="#2a0b10"/>
+  <text x="28" y="619" fill="#d4d4d4" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">Licença ativa • 28 dias</text>
+  <text x="28" y="638" fill="#ff4b4b" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="700">Rodízio Multichips ON</text>
+  <text x="28" y="655" fill="#8f8f8f" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5">Dados 100% locais (SQLite)</text>
+  <rect x="16" y="682" width="198" height="38" rx="10" fill="#0d0709" stroke="#5c0f17"/>
+  <text x="115" y="706" text-anchor="middle" fill="#bbb" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">⏻ Encerrar sistema</text>
+
+  <!-- Main Header -->
+  <text x="264" y="88" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="32" font-weight="800">Red<tspan fill="#e11d2a">Fox</tspan></text>
+  <text x="264" y="110" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5">Envie mensagens em massa no WhatsApp de forma simples e poderosa.</text>
+  <rect x="968" y="62" width="198" height="38" rx="10" fill="#0d0709" stroke="#5c0f17"/>
+  <circle cx="988" cy="81" r="5" fill="#22c55e"/>
+  <text x="1002" y="86" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="600">4 chips conectados</text>
+
+  <!-- Card 1: Script -->
+  <rect x="264" y="132" width="902" height="218" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="286" y="162" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="17" font-weight="700">Script da Mensagem</text>
+  <text x="286" y="180" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">Use {nome}, {cnpj} e {data} para personalizar automaticamente cada envio</text>
+  <rect x="1040" y="146" width="106" height="32" rx="9" fill="#150b0d" stroke="#7d0b14"/>
+  <text x="1093" y="166" text-anchor="middle" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">Modelos ▾</text>
+
+  <rect x="286" y="194" width="860" height="62" rx="10" fill="#0b0b0d" stroke="#2c1014"/>
+  <text x="300" y="218" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Olá, <tspan fill="#ff6b6b" font-weight="700">{nome}</tspan>! Preparamos uma condição especial para o CNPJ <tspan fill="#ff6b6b" font-weight="700">{cnpj}</tspan> hoje (<tspan fill="#ff6b6b" font-weight="700">{data}</tspan>).</text>
+  <text x="300" y="239" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Quer conferir os detalhes? Se não quiser receber mensagens, responda SAIR.</text>
+
+  <text x="286" y="276" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">Prévia: Olá, Maria! Preparamos uma condição especial para o CNPJ 12.345.678/0001-90 hoje (09/12/2026)…</text>
+
+  <!-- Cadence inputs -->
+  <text x="286" y="299" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Limite/Dia</text>
+  <rect x="286" y="305" width="190" height="32" rx="8" fill="#0b0b0d" stroke="#2c1014"/>
+  <text x="298" y="325" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="13">40</text>
+
+  <text x="492" y="299" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Intervalo mínimo (s)</text>
+  <rect x="492" y="305" width="190" height="32" rx="8" fill="#0b0b0d" stroke="#2c1014"/>
+  <text x="504" y="325" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="13">20</text>
+
+  <text x="698" y="299" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11">Intervalo máximo (s)</text>
+  <rect x="698" y="305" width="190" height="32" rx="8" fill="#0b0b0d" stroke="#2c1014"/>
+  <text x="710" y="325" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="13">60</text>
+
+  <rect x="1036" y="301" width="110" height="36" rx="10" fill="url(#btnRed)"/>
+  <text x="1091" y="324" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">▶ Salvar</text>
+
+  <!-- Card 2: Rodízio Automático -->
+  <rect x="264" y="366" width="902" height="104" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="286" y="394" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">Rodízio automático de chips</text>
+  <text x="286" y="413" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">Fila única distribuída em sequência entre todos os WhatsApps conectados, sem duplicar contatos.</text>
+  <rect x="286" y="426" width="136" height="32" rx="9" fill="url(#btnRed)"/>
+  <text x="354" y="447" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="700">▶ Iniciar envio</text>
+  <rect x="434" y="426" width="84" height="32" rx="9" fill="#150b0d" stroke="#7d0b14"/>
+  <text x="476" y="447" text-anchor="middle" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">■ Parar</text>
+  <circle cx="542" cy="442" r="4.5" fill="#22c55e"/>
+  <text x="554" y="447" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Rodízio ativo · 4 chips disponíveis · próximo envio em 34s</text>
+
+  <!-- Card 3: Histórico de disparos -->
+  <rect x="264" y="486" width="902" height="234" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="286" y="514" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">Histórico de disparos</text>
+  <text x="286" y="532" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">148 no total · mostrando os mais recentes</text>
+  <rect x="962" y="498" width="184" height="30" rx="8" fill="#150b0d" stroke="#7d0b14"/>
+  <text x="1054" y="517" text-anchor="middle" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">Tentar de novo os erros</text>
+
+  <!-- Table headers -->
+  <line x1="286" y1="548" x2="1146" y2="548" stroke="#2a1014"/>
+  <text x="286" y="566" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">Nome</text>
+  <text x="456" y="566" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">Telefone</text>
+  <text x="610" y="566" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">CNPJ</text>
+  <text x="772" y="566" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">Resultado</text>
+  <text x="904" y="566" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">Chip responsável</text>
+  <text x="1054" y="566" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5" font-weight="600">Quando</text>
+  <line x1="286" y1="576" x2="1146" y2="576" stroke="#2a1014"/>
+
+  <!-- Rows -->
+  <g font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" fill="#f2f2f2">
+    <text x="286" y="601">Distribuidora Alfa</text><text x="456" y="601" fill="#cfcfcf">5511988421094</text><text x="610" y="601" fill="#cfcfcf">12.345.678/0001-90</text><text x="772" y="601" fill="#4ade80">● Enviado</text><text x="904" y="601">Loja Centro</text><text x="1054" y="601" fill="#a3a3a3">10:14:22</text>
+    <line x1="286" y1="613" x2="1146" y2="613" stroke="#220d11"/>
+    <text x="286" y="636">Mercantil Horizonte</text><text x="456" y="636" fill="#cfcfcf">5575991204431</text><text x="610" y="636" fill="#cfcfcf">34.987.120/0001-12</text><text x="772" y="636" fill="#4ade80">● Enviado</text><text x="904" y="636">Comercial 01</text><text x="1054" y="636" fill="#a3a3a3">10:13:41</text>
+    <line x1="286" y1="648" x2="1146" y2="648" stroke="#220d11"/>
+    <text x="286" y="671">Auto Peças Ribeiro</text><text x="456" y="671" fill="#cfcfcf">5521976543210</text><text x="610" y="671" fill="#cfcfcf">09.112.456/0001-05</text><text x="772" y="671" fill="#4ade80">● Enviado</text><text x="904" y="671">Principal</text><text x="1054" y="671" fill="#a3a3a3">10:12:55</text>
+    <line x1="286" y1="683" x2="1146" y2="683" stroke="#220d11"/>
+    <text x="286" y="704">Casa do Construtor</text><text x="456" y="704" fill="#cfcfcf">5531994012288</text><text x="610" y="704" fill="#cfcfcf">51.209.883/0001-44</text><text x="772" y="704" fill="#f59e0b">● Pediu SAIR</text><text x="904" y="704">Pós-Vendas</text><text x="1054" y="704" fill="#a3a3a3">10:11:19</text>
+  </g>
+</svg>

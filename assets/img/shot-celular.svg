@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Modo Celular via Wi-Fi do RedFox">
+  <defs>
+    <radialGradient id="glow1" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#7a0a14" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#08080a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b0e"/>
+      <stop offset="100%" stop-color="#0c0709"/>
+    </linearGradient>
+    <linearGradient id="btnRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff3b3b"/>
+      <stop offset="100%" stop-color="#a30f1b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#08080a"/>
+  <rect width="1200" height="750" fill="url(#glow1)"/>
+
+  <!-- Left: Desktop Wi-Fi Pairing Card -->
+  <rect x="64" y="96" width="560" height="558" rx="18" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="100" y="148" fill="#ff4b4b" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="2">MODO CELULAR OPCIONAL</text>
+  <text x="100" y="186" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="28" font-weight="800">Disparo assistido pelo celular</text>
+  <text x="100" y="216" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="14">Prefere abrir cada mensagem direto no app oficial do WhatsApp</text>
+  <text x="100" y="236" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="14">ou WhatsApp Business no Android? Acesse pela mesma rede Wi-Fi.</text>
+
+  <!-- Mock QR Card -->
+  <rect x="100" y="268" width="180" height="180" rx="14" fill="#fff"/>
+  <g fill="#111">
+    <rect x="118" y="286" width="42" height="42" rx="4"/><rect x="125" y="293" width="28" height="28" fill="#fff"/><rect x="132" y="300" width="14" height="14"/>
+    <rect x="220" y="286" width="42" height="42" rx="4"/><rect x="227" y="293" width="28" height="28" fill="#fff"/><rect x="234" y="300" width="14" height="14"/>
+    <rect x="118" y="388" width="42" height="42" rx="4"/><rect x="125" y="395" width="28" height="28" fill="#fff"/><rect x="132" y="402" width="14" height="14"/>
+    <rect x="174" y="296" width="12" height="12"/><rect x="192" y="296" width="14" height="24"/><rect x="174" y="320" width="12" height="26"/>
+    <rect x="174" y="356" width="26" height="12"/><rect x="210" y="346" width="18" height="18"/><rect x="236" y="356" width="20" height="12"/>
+    <rect x="180" y="384" width="20" height="20"/><rect x="210" y="384" width="14" height="36"/><rect x="234" y="394" width="24" height="14"/>
+    <rect x="174" y="416" width="26" height="12"/><rect x="234" y="418" width="14" height="12"/>
+  </g>
+
+  <text x="304" y="308" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700">Endereço na rede local:</text>
+  <rect x="304" y="324" width="284" height="40" rx="10" fill="#0b0b0d" stroke="#2c1014"/>
+  <text x="320" y="349" fill="#ff6b6b" font-family="Consolas, monospace" font-size="13.5">http://192.168.0.15:3000/celular.html</text>
+  <text x="304" y="392" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="13">• Suporte a WhatsApp normal e Business</text>
+  <text x="304" y="416" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="13">• Contagem regressiva automática</text>
+  <text x="304" y="440" fill="#cfcfcf" font-family="Segoe UI, system-ui, sans-serif" font-size="13">• Sincronizado com a fila do PC</text>
+
+  <rect x="100" y="484" width="488" height="134" rx="12" fill="#0d0709" stroke="#2a0b10"/>
+  <text x="122" y="514" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700">Controle total do ritmo de envio</text>
+  <text x="122" y="540" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Mesmo no celular, o RedFox aplica o limite diário e o intervalo</text>
+  <text x="122" y="560" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="13">mínimo/máximo configurados no painel, registrando cada contato</text>
+  <text x="122" y="580" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="13">como enviado, pulado ou sem WhatsApp.</text>
+
+  <!-- Right: Smartphone frame -->
+  <rect x="708" y="42" width="388" height="666" rx="38" fill="#120b0d" stroke="#5c0f17" stroke-width="3"/>
+  <rect x="726" y="66" width="352" height="618" rx="26" fill="#08080a"/>
+  <!-- Notch -->
+  <rect x="850" y="76" width="104" height="14" rx="7" fill="#1a0b0e"/>
+
+  <text x="748" y="124" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="800">Red<tspan fill="#e11d2a">Fox</tspan></text>
+
+  <!-- Mobile counters -->
+  <rect x="748" y="142" width="308" height="72" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="825" y="176" text-anchor="middle" fill="#ff4b4b" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="800">14/40</text>
+  <text x="825" y="198" text-anchor="middle" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">hoje</text>
+  <text x="978" y="176" text-anchor="middle" fill="#ff4b4b" font-family="Segoe UI, system-ui, sans-serif" font-size="22" font-weight="800">86</text>
+  <text x="978" y="198" text-anchor="middle" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="12">na fila</text>
+
+  <!-- App selector -->
+  <rect x="748" y="228" width="308" height="72" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="764" y="250" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">Abrir com</text>
+  <rect x="764" y="258" width="276" height="32" rx="8" fill="#0b0b0d" stroke="#2c1014"/>
+  <text x="776" y="279" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">WhatsApp Business (Android) ▾</text>
+
+  <!-- Contact Card -->
+  <rect x="748" y="314" width="308" height="342" rx="14" fill="url(#cardBg)" stroke="#5c0f17"/>
+  <text x="766" y="348" fill="#f2f2f2" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-weight="700">Distribuidora Alfa</text>
+  <text x="766" y="370" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="13">5511988421094</text>
+
+  <rect x="766" y="388" width="272" height="114" rx="10" fill="#0b0b0d" stroke="#2c1014"/>
+  <text x="780" y="412" fill="#e5e5e5" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Olá, Distribuidora Alfa!</text>
+  <text x="780" y="432" fill="#e5e5e5" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">Preparamos uma condição especial</text>
+  <text x="780" y="452" fill="#e5e5e5" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5">para o CNPJ 12.345.678/0001-90.</text>
+  <text x="780" y="478" fill="#a3a3a3" font-family="Segoe UI, system-ui, sans-serif" font-size="11.5">Responda SAIR para não receber.</text>
+
+  <rect x="766" y="520" width="272" height="50" rx="12" fill="url(#btnRed)"/>
+  <text x="902" y="551" text-anchor="middle" fill="#fff" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="700">Abrir no WhatsApp</text>
+
+  <rect x="766" y="582" width="130" height="44" rx="10" fill="#150b0d" stroke="#7d0b14"/>
+  <text x="831" y="609" text-anchor="middle" fill="#eee" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Pular</text>
+  <rect x="908" y="582" width="130" height="44" rx="10" fill="#150b0d" stroke="#7d0b14"/>
+  <text x="973" y="609" text-anchor="middle" fill="#eee" font-family="Segoe UI, system-ui, sans-serif" font-size="13">Sem WhatsApp</text>
+</svg>
